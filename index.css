@@ -1,0 +1,198 @@
+*
+{
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+   font-family: 'Times New Roman', Times, serif
+}
+body
+{
+    background-color: darkgray;
+}
+header
+{
+    background-image: url(img/MonsterBackground.png);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 80px;
+    padding-right: 80px;
+    padding-bottom: 24px;
+    padding-top: 24px;
+}
+
+header nav
+{
+    text-underline-offset: 4px;
+    font-size: 18x;
+}
+
+header nav a
+{
+    color: black;
+    padding: 32px;
+    font-weight: 640;
+    text-underline-position: below ;
+}
+
+#inicio
+{
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    padding: 24px 80px 30px 80px;
+    position: relative;
+}
+
+h1, 
+h2
+{
+    font-weight: 600;
+    font-size: 60px;
+    margin-bottom: 32px;
+}
+
+.paragrafo
+{
+    line-height: 150%;
+    margin-bottom: 32px;
+    font-family: sans-serif;
+    color: black;
+}
+
+.botao
+{
+    border-radius: 10px;
+    background-color: aqua; 
+    text-decoration: none;
+}
+
+#capa
+{
+    border-style: solid;
+    border-color: black;
+    border-width: 3px;
+    margin-right: 40px;
+}
+
+footer
+{
+    background-image: url(img/MonsterBackground.png);
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: space-between;
+    padding-left: 40px;
+    padding-right: 40px;
+    padding-bottom: 12px;
+    padding-top: 12px;
+}
+
+#Net
+{
+    margin-left: 10px;
+    border-radius: 5px;
+}
+
+#MAL
+{
+    margin-left: 10px;
+    border-radius: 5px;
+}
+
+#Crunch
+{
+    border-radius: 5px;
+}
+
+#sobre
+{
+    text-align: center;
+    margin-bottom: 35px;
+}
+#sobre img
+{
+    display: inline-block;
+    margin-bottom: 30px;
+}
+
+#sobre p
+{
+    margin: 0px 35px 0px 35px;
+}
+
+#opiniao
+{
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    padding: 24px 49px 30px 80px;
+    position: relative;
+}
+
+#johan
+{
+    margin-left: 34px;
+}
+
+footer h3
+{
+    margin-bottom: 12px;
+}
+
+#influencia
+{
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    padding: 24px 80px 30px 80px;
+    position: relative;
+}
+
+#influencia img
+{
+    margin-right: 43px;
+}
+
+#personagens
+{
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.personagem
+{
+    padding-top: 9px;
+    margin-left: 15px;
+    margin-right: 15px;
+    border-style: solid;
+    border-color: black;
+    border-radius: 9px;
+    border-width: 2px;
+    transition: transform 0.3s ease;
+    background-color: darkgray;
+}
+
+.personagem:hover
+{
+    transform: scale(1.1);
+}
+
+#per
+{
+    text-align: center;
+    margin-bottom: 65px;
+}
+
+.logos
+{
+    transition: transform 0.3s ease;
+}
+
+.logos:hover
+{
+    transform: scale(1.1);
+}
+
